@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanghavi Aerospace</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: #e5e7eb;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #facc15;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #facc15;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #facc15;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 16px;
+    opacity: 0.85;
+}
+
+.highlight {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* SECTION */
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.section h2 {
+    color: #facc15;
+    margin-bottom: 25px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    background: #273449;
+}
+
+/* PHILOSOPHY */
+.philosophy {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.product-card {
+    background: #111827;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    display: block;
+}
+
+.product-content {
+    padding: 20px;
+}
+
+.product-content h3 {
+    color: #facc15;
+}
+
+.product-content a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* PROCESS */
+.process {
+    background: #020617;
+    padding: 30px;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cta a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #facc15;
+    color: #000;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background: #020617;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Sanghavi Aerospace</div>
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#capability">Capability</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Advanced Electronics Design for Aerospace & High-Reliability Systems</h1>
+    <p>
+        Sanghavi Aerospace delivers mission-critical electronic systems — from concept to deployment — 
+        with precision engineering, reliability, and SWaP optimization.
+    </p>
+
+    <div class="highlight">
+        Electronics | Embedded | Optical | Thermal | Mechanical | High Reliability | Low SWaP
+    </div>
+</div>
+
+<!-- CAPABILITY -->
+<div class="section" id="capability">
+    <h2>Core Engineering Capabilities</h2>
+
+    <div class="grid">
+        <div class="card"><strong>Electronics Design</strong><br>Analog, power, mixed-signal and high-speed systems</div>
+        <div class="card"><strong>Embedded Systems</strong><br>MCU/FPGA, real-time control and communication</div>
+        <div class="card"><strong>Motor Control</strong><br>Precision control with protection and feedback systems</div>
+        <div class="card"><strong>Sensing & Intelligent Systems</strong><br>Indoor environment monitoring, IoT-enabled platforms and networked sensing</div>
+        <div class="card"><strong>Multimedia Processing</strong><br>SoM boards, display systems and high-speed interfaces</div>
+        <div class="card"><strong>System Integration</strong><br>End-to-end architecture and subsystem coordination</div>
+    </div>
+</div>
+
+<!-- ENGINEERING DEPTH -->
+<div class="section">
+    <h2>Engineering Depth</h2>
+
+    <div class="grid">
+        <div class="card">Optical design & illumination engineering</div>
+        <div class="card">Thermal analysis & heat management</div>
+        <div class="card">Mechanical design for harsh environments</div>
+        <div class="card">Signal integrity & EMI/EMC considerations</div>
+        <div class="card">Reliability engineering & derating</div>
+    </div>
+</div>
+
+<!-- DESIGN PHILOSOPHY -->
+<div class="section">
+    <h2>Design Philosophy</h2>
+
+    <div class="philosophy">
+        <div class="card">Low SWaP Optimization</div>
+        <div class="card">Failure-Tolerant Architecture</div>
+        <div class="card">Modular & Scalable Design</div>
+        <div class="card">Flexible Power & Control</div>
+        <div class="card">Designed for Harsh Environments</div>
+    </div>
+</div>
+
+<!-- APPLICATIONS -->
+<div class="section">
+    <h2>Applications</h2>
+
+    <div class="grid">
+        <div class="card">Aerospace & Space Systems</div>
+        <div class="card">Defense & Military</div>
+        <div class="card">UAV & Autonomous Systems</div>
+        <div class="card">Indoor Monitoring & IoT Systems</div>
+        <div class="card">Industrial High-Reliability Systems</div>
+    </div>
+</div>
+
+<!-- PROCESS -->
+<div class="section">
+    <h2>Development Approach</h2>
+
+    <div class="process">
+        Concept → Design → Simulation → Prototype → Validation → Deployment
+        <br><br>
+        In-house development, multi-layer PCB capability, testing & validation, 
+        and complete engineering documentation ensure reliability and traceability.
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="section" id="products">
+    <h2>Featured Work</h2>
+
+    <div class="products">
+        
+        <div class="product-card">
+            <img src="representative_lighting.png" alt="Lighting System">
+            <div class="product-content">
+                <h3>Adaptive Lighting System</h3>
+                <p>Intelligent distributed lighting with circadian-based control and high reliability design.</p>
+                <a href="index_lighting.html">View Details →</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="representative_beacon.png" alt="Beacon System">
+            <div class="product-content">
+                <h3>Visible & IR Beacon System</h3>
+                <p>Dual-spectrum signaling platform for aerospace and search & rescue operations.</p>
+                <a href="index_beacon.html">View Details →</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- CTA -->
+<div class="cta" id="contact">
+    <h2>Discuss Your Requirement</h2>
+    <p>We collaborate on custom electronic system design for mission-critical applications.</p>
+    <a href="#">Contact Us</a>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 | Sanghavi Aerospace
+</div>
+
+</body>
+</html>
