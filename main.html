@@ -6,11 +6,16 @@
 <title>Sanghavi Aerospace</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap');
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #0b1220;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a0f1f 0%, #1a1f35 50%, #0f1428 100%);
     color: #e5e7eb;
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
 }
 
 /* NAVBAR */
@@ -18,108 +23,157 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 40px;
-    background: #020617;
-    border-bottom: 1px solid #1e293b;
+    padding: 20px 40px;
+    background: linear-gradient(180deg, rgba(2, 6, 23, 0.95) 0%, rgba(15, 23, 42, 0.8) 100%);
+    border-bottom: 2px solid rgba(250, 204, 21, 0.2);
+    backdrop-filter: blur(10px);
 }
 
 .logo {
-    font-size: 20px;
-    font-weight: bold;
+    font-size: 24px;
+    font-weight: 700;
     color: #facc15;
+    letter-spacing: 0px;
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    font-weight: 900;
 }
 
 .nav-links a {
-    margin-left: 25px;
+    margin-left: 30px;
     text-decoration: none;
-    color: #e5e7eb;
-    font-size: 14px;
+    color: #cbd5e1;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
 }
 
 .nav-links a:hover {
     color: #facc15;
 }
 
+.nav-links a:hover::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #facc15;
+}
+
 /* HERO */
 .hero {
     text-align: center;
-    padding: 80px 20px 60px;
-    max-width: 900px;
+    padding: 100px 20px 80px;
+    max-width: 1000px;
     margin: auto;
+    background: radial-gradient(ellipse at center, rgba(250, 204, 21, 0.05) 0%, transparent 70%);
 }
 
 .hero h1 {
-    font-size: 36px;
+    font-size: 48px;
     color: #facc15;
+    font-weight: 900;
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    text-transform: uppercase;
 }
 
 .hero p {
-    margin-top: 15px;
-    font-size: 16px;
-    opacity: 0.85;
+    margin-top: 20px;
+    font-size: 18px;
+    opacity: 0.9;
+    line-height: 1.7;
 }
 
 .highlight {
-    margin-top: 20px;
-    font-size: 14px;
-    opacity: 0.7;
+    margin-top: 25px;
+    font-size: 15px;
+    opacity: 0.75;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
 }
 
 /* SECTION */
 .section {
     max-width: 1100px;
     margin: auto;
-    padding: 60px 20px;
+    padding: 80px 20px;
+    background: radial-gradient(circle at 20% 50%, rgba(250, 204, 21, 0.02) 0%, transparent 50%);
 }
 
 .section h2 {
     color: #facc15;
-    margin-bottom: 25px;
+    margin-bottom: 35px;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 700;
 }
 
 /* GRID */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 20px;
+    gap: 25px;
 }
 
 .card {
-    background: #1e293b;
-    padding: 20px;
-    border-radius: 10px;
-    font-size: 14px;
-    transition: 0.2s;
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(15, 23, 42, 0.6) 100%);
+    padding: 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(250, 204, 21, 0.1);
+    backdrop-filter: blur(8px);
 }
 
 .card:hover {
-    transform: translateY(-4px);
-    background: #273449;
+    transform: translateY(-6px);
+    background: linear-gradient(135deg, rgba(39, 52, 73, 0.9) 0%, rgba(30, 41, 59, 0.8) 100%);
+    border-color: rgba(250, 204, 21, 0.3);
+    box-shadow: 0 20px 40px rgba(250, 204, 21, 0.1);
+}
+
+.card strong {
+    color: #facc15;
+    font-weight: 600;
 }
 
 /* PHILOSOPHY */
 .philosophy {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
+    gap: 25px;
 }
 
 /* PRODUCTS */
 .products {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 25px;
+    gap: 30px;
 }
 
 .product-card {
-    background: #111827;
-    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(17, 24, 39, 0.8) 0%, rgba(10, 15, 31, 0.6) 100%);
+    border-radius: 14px;
     overflow: hidden;
-    transition: 0.2s;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(250, 204, 21, 0.1);
+    backdrop-filter: blur(8px);
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
+    border-color: rgba(250, 204, 21, 0.3);
+    box-shadow: 0 25px 50px rgba(250, 204, 21, 0.15);
 }
 
 .product-card img {
@@ -128,44 +182,80 @@ body {
 }
 
 .product-content {
-    padding: 20px;
+    padding: 28px;
 }
 
 .product-content h3 {
     color: #facc15;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    margin: 0 0 12px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-content p {
+    font-size: 15px;
+    opacity: 0.9;
+    line-height: 1.6;
 }
 
 .product-content a {
     display: inline-block;
-    margin-top: 10px;
+    margin-top: 15px;
     color: #38bdf8;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.product-content a:hover {
+    color: #facc15;
+    transform: translateX(4px);
 }
 
 /* PROCESS */
 .process {
-    background: #020617;
-    padding: 30px;
-    border-radius: 10px;
-    line-height: 1.6;
+    background: linear-gradient(135deg, rgba(2, 6, 23, 0.8) 0%, rgba(15, 23, 42, 0.6) 100%);
+    padding: 40px;
+    border-radius: 12px;
+    line-height: 1.8;
+    font-size: 15px;
+    border: 1px solid rgba(250, 204, 21, 0.1);
+    backdrop-filter: blur(8px);
+}
+
+.process strong {
+    color: #facc15;
+    font-weight: 600;
 }
 
 /* CTA */
 .cta {
     text-align: center;
-    padding: 60px 20px;
+    padding: 80px 20px;
+    background: radial-gradient(circle at 50% 50%, rgba(250, 204, 21, 0.05) 0%, transparent 60%);
 }
 
 .cta a {
     display: inline-block;
-    margin-top: 15px;
-    padding: 12px 25px;
-    background: #facc15;
+    margin-top: 20px;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
     color: #000;
     text-decoration: none;
-    border-radius: 6px;
-    font-weight: bold;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(250, 204, 21, 0.2);
+}
+
+.cta a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(250, 204, 21, 0.3);
 }
 
 /* MAKE IN INDIA */
@@ -175,14 +265,19 @@ body {
     margin-right: 20px;
     display: block;
     flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.mii-logo:hover {
+    transform: scale(1.05);
 }
 
 .cta-container {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 40px;
-    padding: 40px 20px;
+    gap: 60px;
+    padding: 50px 20px;
     max-width: 1200px;
     margin: 0 auto;
 }
@@ -195,22 +290,54 @@ body {
 .cta-content h2 {
     color: #facc15;
     margin-top: 0;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 15px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.cta-content p {
+    font-size: 16px;
+    opacity: 0.9;
+    line-height: 1.6;
 }
 
 /* FOOTER */
 .footer {
-    margin-top: 40px;
-    padding: 20px;
+    margin-top: 0;
+    padding: 30px 20px;
     text-align: center;
-    background: #020617;
-    font-size: 13px;
+    background: linear-gradient(180deg, rgba(2, 6, 23, 0.95) 0%, rgba(10, 15, 31, 0.9) 100%);
+    font-size: 14px;
+    border-top: 1px solid rgba(250, 204, 21, 0.1);
 }
 
 @media (max-width: 768px) {
     .products {
         grid-template-columns: 1fr;
     }
+    
+    .hero h1 {
+        font-size: 36px;
+    }
+    
+    .section h2 {
+        font-size: 26px;
+    }
+    
+    .cta-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .mii-logo {
+        margin-left: 0;
+        margin-right: 0;
+    }
 }
+</style>
 </style>
 </head>
 
@@ -218,7 +345,7 @@ body {
 
 <!-- NAVBAR -->
 <div class="navbar">
-    <div class="logo">Sanghavi Aerospace</div>
+    <div class="logo">SANGHAVI AEROSPACE</div>
     <div class="nav-links">
         <a href="#">Home</a>
         <a href="#capability">Capability</a>
@@ -234,10 +361,6 @@ body {
         Sanghavi Aerospace delivers mission-critical electronic systems — from concept to deployment — 
         with precision engineering, reliability, and SWaP optimization.
     </p>
-
-    <div class="highlight">
-        Electronics | Embedded | Optical | Thermal | Mechanical | High Reliability | Low SWaP
-    </div>
 </div>
 
 <!-- CAPABILITY -->
@@ -246,7 +369,7 @@ body {
 
     <div class="grid">
         <div class="card"><strong>Electronics Design</strong><br>Analog, power, mixed-signal and high-speed systems</div>
-        <div class="card"><strong>Embedded Systems</strong><br>MCU/FPGA, real-time control and communication</div>
+        <div class="card"><strong>Embedded Systems</strong><br>MCU-based real-time control, communication protocols, and embedded software architecture</div>
         <div class="card"><strong>Motor Control</strong><br>Precision control with protection and feedback systems</div>
         <div class="card"><strong>Sensing & Intelligent Systems</strong><br>Indoor environment monitoring, IoT-enabled platforms and networked sensing</div>
         <div class="card"><strong>Multimedia Processing</strong><br>SoM boards, display systems and high-speed interfaces</div>
@@ -278,6 +401,22 @@ body {
         <div class="card"><strong>Modular & Scalable Design</strong><br>Flexible, configurable solutions adaptable to diverse mission requirements</div>
         <div class="card"><strong>Flexible Power & Control</strong><br>Compatible with multiple power sources and control interface standards</div>
         <div class="card"><strong>Designed for Harsh Environments</strong><br>Proven performance in extreme temperature, moisture, vibration, and radiation conditions</div>
+    </div>
+</div>
+
+<!-- TEAM EXPERTISE -->
+<div class="section">
+    <h2>Team Expertise</h2>
+
+    <div class="grid">
+        <div class="card"><strong>Analog & Power Electronics</strong><br>Specialists with deep expertise in DC-DC converters, power management, signal conditioning, and precision analog circuits</div>
+        <div class="card"><strong>Embedded & Digital Design</strong><br>Engineers proficient in microcontroller programming, real-time embedded systems, and digital signal processing</div>
+        <div class="card"><strong>Optical & Photonics Engineering</strong><br>Experts in LED design, photometric analysis, optical path optimization, and high-power illumination systems</div>
+        <div class="card"><strong>PCB Design & Layout</strong><br>Experienced designers in multi-layer PCB fabrication, signal integrity, EMI/EMC compliance, and high-density assembly</div>
+        <div class="card"><strong>Firmware & Software Development</strong><br>Full-stack developers specializing in embedded C/C++, real-time operating systems, IoT protocols, and cloud integration</div>
+        <div class="card"><strong>Mechanical & Thermal Engineering</strong><br>Designers proficient in mechanical CAD, thermal analysis, environmental sealing, and ruggedized system design</div>
+        <div class="card"><strong>Testing & Validation</strong><br>Quality assurance specialists with expertise in system-level testing, environmental qualification, and reliability analysis</div>
+        <div class="card"><strong>System Integration & Architecture</strong><br>Senior engineers with experience in end-to-end system design, subsystem coordination, and mission-critical applications</div>
     </div>
 </div>
 
@@ -374,7 +513,7 @@ body {
 
 <!-- FOOTER -->
 <div class="footer">
-    © 2026 | Sanghavi Aerospace
+    © 2026 | SANGHAVI AEROSPACE
 </div>
 
 </body>
