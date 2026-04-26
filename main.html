@@ -168,6 +168,35 @@ body {
     font-weight: bold;
 }
 
+/* MAKE IN INDIA */
+.mii-logo {
+    height: 200px;
+    margin-left: auto;
+    margin-right: 20px;
+    display: block;
+    flex-shrink: 0;
+}
+
+.cta-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cta-content {
+    text-align: center;
+    flex: 0 1 auto;
+}
+
+.cta-content h2 {
+    color: #facc15;
+    margin-top: 0;
+}
+
 /* FOOTER */
 .footer {
     margin-top: 40px;
@@ -222,6 +251,7 @@ body {
         <div class="card"><strong>Sensing & Intelligent Systems</strong><br>Indoor environment monitoring, IoT-enabled platforms and networked sensing</div>
         <div class="card"><strong>Multimedia Processing</strong><br>SoM boards, display systems and high-speed interfaces</div>
         <div class="card"><strong>System Integration</strong><br>End-to-end architecture and subsystem coordination</div>
+        <div class="card"><strong>Software Development</strong><br>Firmware, drivers, cloud integration, and application software</div>
     </div>
 </div>
 
@@ -230,11 +260,11 @@ body {
     <h2>Engineering Depth</h2>
 
     <div class="grid">
-        <div class="card">Optical design & illumination engineering</div>
-        <div class="card">Thermal analysis & heat management</div>
-        <div class="card">Mechanical design for harsh environments</div>
-        <div class="card">Signal integrity & EMI/EMC considerations</div>
-        <div class="card">Reliability engineering & derating</div>
+        <div class="card"><strong>Optical Design & Illumination</strong><br>Advanced light path optimization and photometric performance validation</div>
+        <div class="card"><strong>Thermal Analysis & Heat Management</strong><br>Optimized thermal design for reliable continuous operation across temperature ranges</div>
+        <div class="card"><strong>Mechanical Design for Harsh Environments</strong><br>Ruggedized construction withstanding extreme temperature, moisture, and vibration</div>
+        <div class="card"><strong>Signal Integrity & EMI/EMC</strong><br>High-speed signal validation and comprehensive electromagnetic compatibility analysis</div>
+        <div class="card"><strong>Reliability Engineering & Derating</strong><br>Predictive reliability modeling with conservative operating margins and failure analysis</div>
     </div>
 </div>
 
@@ -243,11 +273,11 @@ body {
     <h2>Design Philosophy</h2>
 
     <div class="philosophy">
-        <div class="card">Low SWaP Optimization</div>
-        <div class="card">Failure-Tolerant Architecture</div>
-        <div class="card">Modular & Scalable Design</div>
-        <div class="card">Flexible Power & Control</div>
-        <div class="card">Designed for Harsh Environments</div>
+        <div class="card"><strong>Low SWaP Optimization</strong><br>Minimizing size, weight, and power consumption for efficient mission deployment</div>
+        <div class="card"><strong>Failure-Tolerant Architecture</strong><br>Systems engineered to maintain critical operation even during partial faults</div>
+        <div class="card"><strong>Modular & Scalable Design</strong><br>Flexible, configurable solutions adaptable to diverse mission requirements</div>
+        <div class="card"><strong>Flexible Power & Control</strong><br>Compatible with multiple power sources and control interface standards</div>
+        <div class="card"><strong>Designed for Harsh Environments</strong><br>Proven performance in extreme temperature, moisture, vibration, and radiation conditions</div>
     </div>
 </div>
 
@@ -269,9 +299,14 @@ body {
     <h2>Development Approach</h2>
 
     <div class="process">
-        Concept → Design → Simulation → Prototype → Validation → Deployment
+        <strong>Concept:</strong> Requirements analysis and system architecture definition
+        <br><strong>Design:</strong> Detailed schematics, layouts, and thermal/mechanical models
+        <br><strong>Simulation:</strong> SPICE, thermal, and EMC pre-validation
+        <br><strong>Prototype:</strong> PCB and Mechanical design, quick turn-key fabrication and assembly
+        <br><strong>Validation:</strong> Comprehensive testing and performance verification
+        <br><strong>Deployment:</strong> Complete engineering documentation and field support
         <br><br>
-        In-house development, multi-layer PCB capability, testing & validation, 
+        In-house development capability, multi-layer PCB design, assembly, rigorous testing & validation, 
         and complete engineering documentation ensure reliability and traceability.
     </div>
 </div>
@@ -327,9 +362,14 @@ body {
 
 <!-- CTA -->
 <div class="cta" id="contact">
-    <h2>Discuss Your Requirement</h2>
-    <p>We collaborate on custom electronic system design for mission-critical applications.</p>
-    <a href="#">Contact Us</a>
+    <div class="cta-container">
+        <div class="cta-content">
+            <h2>Discuss Your Requirement</h2>
+            <p>We collaborate on custom electronic system design for mission-critical applications.</p>
+            <a href="#">Contact Us</a>
+        </div>
+        <img src="mii.png" alt="Make In India" class="mii-logo">
+    </div>
 </div>
 
 <!-- FOOTER -->
